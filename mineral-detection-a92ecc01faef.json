@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "mineral-detection",
+  "private_key_id": "a92ecc01faefc9545b685ee87ab6b4b11cd0af2b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDjD/Tpgb96yCy2\ncvb1u3ZyKYaM04zIEFk9E7OhZ9KLB9fCOyB5A5yjyftolrlw+QPGIM+RVFlvXDGG\nWHFtbcO5f8ER0v9iWT4ZsND6aXG1OQJtFvgYC0m8K00xeC0xNKYGajtwNAQ16x8c\n8qgD4nX7QeplR3F6vdk5Iis4yiccHKPAncWGn22eDLQ7OYZF2Q75Z7/x5DpToqLX\nbr7ZEFv1ELUkkKnjFvjFhOVwjoqTBPzb2KiyyO0QrNwdVmM3eI1SyfmLCK4w5pfo\n/TriqNhy5fP5doToppEG0hThMkn/RV6JVIGWf8JPk7CARuIR4mwTi/780p22eyPC\nhJqCSs83AgMBAAECggEAaIJdKyb1j5lX/yf+JE+C7nvPer0aNLFVqaeKS9WiEizr\ncXJOeXSgocCjT1nkg6uRwZ0zfIQy3+8yuk+18XSOnDBBmKchtc42p5N7NG7ZD9zs\nEXL7gPGdIBdcIdNbFaVSb2xw7C187KZKPUQw8gzHWfzWWoReJm0AcOwZsbtV8fkc\ncgPWNq+JIIqEuFM5gBbgA0kyptJemUL0XK6VpLT4B8XldQ5dI3XM+En6y+hXWEwN\n2B8OycrZTRR6KVNF++TYoHkFn1LQU8SvGxR3bKME1Y6SrPFiB/YK5Bn4GO3w1jtz\n+z7YnZlZH0o39BJApuR8Guc7bwtBU2bBINqhxYEWzQKBgQD844Px8ZPiB9pIkiLV\ndRU2nsrLGCnB8HrYpMytjhhfuXZtBxm0grTv5dzueNPKtGdkcqIijbAOuSuaOh1p\nAhfL0e2Q6qSyojc/KTHFfEFXAIyg8imtFZhKpqEgl5J8S5AtB3PX4cbVWYlT5r0L\nkoqrdm5dakIqFjeSYzQyMzfDUwKBgQDl2xmPu/wSOHncNaFmf4jh2oL4bFveXRL9\n7HTJqFXSYM0I+DAdAdCpIQwcySt0zX13poSokZHqOD3Odu58cyEb5L688J78XxQC\neF1xt0NEa/WLB0y3SqfDnlHsfB7PeFK9kDI/Z7AhpV3H1zkUchF6POgTm3YIiuOm\nWuG7+7oMDQKBgQCAnGzUNRoSkA/RbJDOolcBikx0cXt7KIQxfc6iTWvT8wxpcnz+\nMqM2hl6P4V9E7e7PRQV0MT7ingWwz/F5IBleDQuW8d6FAr66Hoczenf4eU0L5VyQ\nrDThclDrtGpJUFyoqeueVTK7+mc/BlAKfKKNhROn6oxvvxDQICfBiA7KBQKBgFXG\n+vYJuBrwmoFUPkQq6eEnE2MzxODpqPG7sSWkPUrCNyHWxNW+XKkRHR0M8buoB9+D\n89OYZ3SZwm7vMTaeHEf1iDyoKxyROr1lP7H1KxQ4maxlb/qi0JKO3ZG8DB9ujqoR\nSr8gqbkUpjeymKmJm/4bBpxykozDkAr/tWfam+ZtAoGARTWyUUI8ghCG5eFB7MVF\nbccX5UbVxbwQUyiqCAiYO1N4+qcbtgeKQiYPCE1gPecgdY3Z9Rzg/PtdEmqH/k/Y\nTDwe1HakrZNxP4i9ichRIDjSnk5fPHlhEI7hyj5PtfQZn0+y+FvWvxPcInX6LPqR\nhM2qDaH3vnDbJe3f+MvjrDo=\n-----END PRIVATE KEY-----\n",
+  "client_email": "mineral-detection@mineral-detection.iam.gserviceaccount.com",
+  "client_id": "106638297275480322112",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/mineral-detection%40mineral-detection.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
